@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { pool } from "./db.ts";
+import { pool } from "./db";
 
 export type RsvpStatus = "Going" | "Invited" | "Maybe" | "Declined";
 

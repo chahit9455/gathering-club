@@ -30,6 +30,25 @@ Open [http://localhost:5173](http://localhost:5173). Vite serves the React app a
 
 The API listens on port `3002` by default; set `PORT` to use a different port. Update the Vite proxy in `vite.config.ts` to match when changing the API port for local development. Guest endpoints are `GET`/`POST /api/guests`, `PATCH /api/guests/:id` (RSVP status), and `DELETE /api/guests/:id`.
 
+## Deploy on Vercel (full app)
+
+The whole app can run on Vercel: Vite builds the frontend to `dist/`, and `api/index.ts` runs the Express API as a single Vercel Function. `vercel.json` sends `/api/*` to that function and lets every other route fall back to the SPA.
+
+1. Import the repository at [vercel.com/new](https://vercel.com/new). Vercel detects Vite; keep build command `npm run build` and output directory `dist`.
+2. Add these environment variables in **Project Settings → Environment Variables** (never commit `.env`):
+   - `DATABASE_URL`
+   - `ADMIN_USERNAME`
+   - `ADMIN_PASSWORD`
+   - `SESSION_SECRET` (at least 32 random characters)
+   - `APP_BASE_URL` — your deployed URL, e.g. `https://your-app.vercel.app`
+   - `STRIPE_SECRET_KEY`
+   - `STRIPE_WEBHOOK_SECRET`
+   - `NODE_ENV=production`
+3. Deploy. The frontend and API share one domain, so signed session cookies and `/api` calls work without extra CORS setup.
+4. Point the Stripe webhook at `https://your-app.vercel.app/api/stripe/webhook`.
+
+The database tables are created on the first API request. Render still works as described above using `npm run build` and `npm start`; the same environment variables apply.
+
 ## Troubleshooting database connectivity
 
 Some ISPs and routers refuse DNS queries for `neon.tech`. If the API exits with `getaddrinfo ENOTFOUND`, set `DNS_FALLBACK_SERVERS` (for example `8.8.8.8,1.1.1.1`) and the server will retry the lookup through public DNS automatically. Set it to an empty value to disable the fallback.

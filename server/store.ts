@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
-import { pool } from "./db.ts";
-import type { EventInput, EventStatus, GathererEvent, PublicGathererEvent } from "./types.ts";
+import { pool } from "./db";
+import type { EventInput, EventStatus, GathererEvent, PublicGathererEvent } from "./types";
 
 export class EventCapacityError extends Error {
   constructor() {

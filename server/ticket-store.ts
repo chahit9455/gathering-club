@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { pool } from "./db.ts";
+import { pool } from "./db";
 
 export type TicketOrderStatus = "pending" | "paid" | "expired" | "cancelled" | "refund_pending" | "refunded";
 
