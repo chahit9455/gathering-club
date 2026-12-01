@@ -1,5 +1,5 @@
 import "dotenv/config";
-import { app, ensureInitialized } from "./app";
+import { app, ensureInitialized } from "./app.js";
 
 const port = Number(process.env.PORT ?? 3002);
 
