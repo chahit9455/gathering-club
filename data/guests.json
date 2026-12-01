@@ -1,0 +1,66 @@
+[
+  {
+    "id": "guest-01",
+    "name": "Olivia Bennett",
+    "email": "olivia@example.com",
+    "eventId": "ev-01",
+    "status": "Invited",
+    "addedAt": "2026-11-20"
+  },
+  {
+    "id": "guest-02",
+    "name": "Noah Williams",
+    "email": "noah@example.com",
+    "eventId": "ev-01",
+    "status": "Invited",
+    "addedAt": "2026-11-21"
+  },
+  {
+    "id": "guest-03",
+    "name": "Isabella Garcia",
+    "email": "isabella@example.com",
+    "eventId": "ev-01",
+    "status": "Maybe",
+    "addedAt": "2026-11-22"
+  },
+  {
+    "id": "guest-04",
+    "name": "Liam Johnson",
+    "email": "liam@example.com",
+    "eventId": "ev-02",
+    "status": "Going",
+    "addedAt": "2026-11-23"
+  },
+  {
+    "id": "guest-05",
+    "name": "Sophia Martinez",
+    "email": "sophia@example.com",
+    "eventId": "ev-02",
+    "status": "Invited",
+    "addedAt": "2026-11-24"
+  },
+  {
+    "id": "guest-06",
+    "name": "Ethan Davis",
+    "email": "ethan@example.com",
+    "eventId": "ev-03",
+    "status": "Invited",
+    "addedAt": "2026-11-25"
+  },
+  {
+    "id": "guest-07",
+    "name": "Amelia Wilson",
+    "email": "amelia@example.com",
+    "eventId": "ev-04",
+    "status": "Going",
+    "addedAt": "2026-11-26"
+  },
+  {
+    "id": "guest-08",
+    "name": "Lucas Brown",
+    "email": "lucas@example.com",
+    "eventId": "ev-05",
+    "status": "Maybe",
+    "addedAt": "2026-11-27"
+  }
+]

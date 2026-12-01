@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111b39"/>
+      <stop offset="1" stop-color="#352047"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="0" cy="0" r="1" gradientTransform="matrix(0 11 -12 0 24 34)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe787"/>
+      <stop offset=".48" stop-color="#ff9c4a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff9c4a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="15" fill="url(#sky)"/>
+  <path d="M4 35c7-5 12-5 20 0s14 4 20-1v13H4V35Z" fill="#211729"/>
+  <g stroke="#ffe8aa" stroke-linecap="round" stroke-width="1.4">
+    <path d="M13 14v-3m0 9v-3m-6-1h3m6 0h3m-10-5 2 2m4 4 2 2m0-8-2 2m-4 4-2 2"/>
+    <path d="M35 10V8m0 6v-2m-4-1h2m4 0h2m-7-3 1 1m3 3 1 1m0-5-1 1m-3 3-1 1" stroke="#dce0ff"/>
+  </g>
+  <circle cx="24" cy="34" r="11" fill="url(#flame)"/>
+  <path d="M23 39c-4-2-2-5 1-9 0 3 4 3 2 7 3-2 3-4 2-6 4 4 2 8-2 9-2 0-3-.4-3-1Z" fill="#ffd46a"/>
+  <g fill="#15131d">
+    <circle cx="12" cy="28" r="2.7"/>
+    <path d="M8 32c1-2 2-2 4-2s3 1 4 3l2 5h-3l-2-3-1 5H8l1-5-3 3H4l2-4c.5-1 1-2 2-2Z"/>
+    <circle cx="36" cy="28" r="2.7"/>
+    <path d="M31 33c1-2 2-3 5-3s4 1 5 3l3 4h-3l-3-2-1 5h-4l1-5-2 3h-3l2-4Z"/>
+  </g>
+</svg>

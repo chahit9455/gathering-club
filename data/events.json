@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ev-01",
+    "name": "Designing What's Next",
+    "date": "2026-12-08",
+    "location": "The Hoxton, Shoreditch",
+    "category": "Conference",
+    "status": "Upcoming",
+    "attendees": 184,
+    "capacity": 240,
+    "host": "Mia Chen"
+  },
+  {
+    "id": "ev-02",
+    "name": "The Makers' Table",
+    "date": "2026-12-12",
+    "location": "Spring Studios, New York",
+    "category": "Networking",
+    "status": "Upcoming",
+    "attendees": 72,
+    "capacity": 90,
+    "host": "Jordan Lee"
+  },
+  {
+    "id": "ev-03",
+    "name": "Studio Sessions: Winter",
+    "date": "2026-12-18",
+    "location": "NeueHouse Madison Sq",
+    "category": "Workshop",
+    "status": "Planning",
+    "attendees": 38,
+    "capacity": 60,
+    "host": "Avery Brooks"
+  },
+  {
+    "id": "ev-04",
+    "name": "A Little Holiday Magic",
+    "date": "2026-12-20",
+    "location": "The Glasshouse, Brooklyn",
+    "category": "Celebration",
+    "status": "Planning",
+    "attendees": 126,
+    "capacity": 180,
+    "host": "Sam Rivera"
+  },
+  {
+    "id": "ev-05",
+    "name": "Good Things, Gathered",
+    "date": "2027-01-09",
+    "location": "NeueHouse Hollywood",
+    "category": "Social",
+    "status": "Upcoming",
+    "attendees": 93,
+    "capacity": 140,
+    "host": "Mia Chen"
+  },
+  {
+    "id": "ev-06",
+    "name": "Creative Mornings: Reset",
+    "date": "2026-11-14",
+    "location": "Ace Hotel, Brooklyn",
+    "category": "Workshop",
+    "status": "Completed",
+    "attendees": 58,
+    "capacity": 60,
+    "host": "Jordan Lee"
+  },
+  {
+    "id": "ev-07",
+    "name": "Ideas After Hours",
+    "date": "2026-11-02",
+    "location": "Public Records, Brooklyn",
+    "category": "Social",
+    "status": "Completed",
+    "attendees": 146,
+    "capacity": 160,
+    "host": "Avery Brooks"
+  }
+]
